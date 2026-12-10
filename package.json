@@ -1,0 +1,23 @@
+{
+  "name": "3519-nodejs-vidflow-projeto-base",
+  "version": "1.0.0",
+  "description": "O VidFlow é uma plataforma de compartilhamento de vídeos desenvolvida para praticar o consumo de APIs e organizar uma interface responsiva.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcos-msilva-dev/vidflow-project.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marcos-msilva-dev/vidflow-project/issues"
+  },
+  "homepage": "https://github.com/marcos-msilva-dev/vidflow-project#readme",
+  "devDependencies": {
+    "eslint": "^10.16.0",
+    "prettier": "3.10.2"
+  }
+}
